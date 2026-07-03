@@ -58,6 +58,7 @@ src/
 ├── layouts/
 ├── sections/
 ├── styles/
+├── types/
 ├── App.tsx
 └── main.tsx
 ```
